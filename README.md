@@ -1,81 +1,61 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Saad Ahmed</h1>
 
-# 👋 Hi, I'm  Sheikh Saad Ahmed
+<h3 align="center">
+💻 Software Engineering Student | ☕ Java Developer | 🌐 Full-Stack Web Developer
+</h3>
 
-### 💻 Software Engineering Student | ☕ Java Developer | 🌐 Full Stack Web Developer
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&pause=1000&color=00C8FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile!;Software+Engineering+Student;Java+Developer;Full+Stack+Web+Developer;Building+Real+World+Projects;Always+Learning+New+Things+🚀" />
-
-<p>
-<img src="https://komarev.com/ghpvc/?username=saadahmed123gs&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&color=00F7FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Java+Developer;Software+Engineering+Student;Full+Stack+Web+Developer;Always+Learning+New+Things..." />
 </p>
-
-</div>
 
 ---
 
-# 🚀 About Me
+## 🚀 About Me
 
 🎓 BS Software Engineering Student
 
-💻 Passionate about Software Engineering, Java Development, Data Structures & Algorithms, and Full Stack Web Development.
+💻 Passionate about Java Development, Data Structures & Algorithms and Full-Stack Development.
 
-🌱 **Currently Learning**
+🌱 Currently Learning
 
-- ☕ Java Advanced Concepts
-- 🌐 Full Stack Web Development
-- 🍃 Spring Boot
-- 🗄️ MySQL
-- ⚡ REST APIs
-- 🌳 Data Structures & Algorithms
+- Full Stack Web Development
+- Spring Boot
+- MySQL
+- Git & GitHub
 
-🎯 **Career Goal**
+🎯 Goal
 
-Become a Professional Software Engineer, build scalable software, and contribute to impactful real-world projects.
+Become a Professional Full Stack Software Engineer.
 
 ---
 
-# 🌐 Connect With Me
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/www.linkedin.com/in/sheikh-saad-ahmed-02693a323/"><img src="https://skillicons.dev/icons?i=linkedin" height="45"></a>
+<a href="mailto:saadahmed1415@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45"></a>
+<a href="https://github.com/saadahmed123gs"><img src="https://skillicons.dev/icons?i=github" height="45"></a>
+</p>
+
+---
+
+## 💻 Tech Stack
 
 <p align="center">
 
-<a href="www.linkedin.com/in/sheikh-saad-ahmed-02693a323">
-<img src="https://skillicons.dev/icons?i=linkedin" height="55"/>
-</a>
-
-&nbsp;&nbsp;
-
-<a href="mailto:saadahmed1415@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="55"/>
-</a>
-
-&nbsp;&nbsp;
-
-<a href="https://github.com/saadahmed123gs">
-<img src="https://skillicons.dev/icons?i=github" height="55"/>
-</a>
+<img src="https://skillicons.dev/icons?i=java,c,html,css,js,mysql,git,github,vscode,idea" />
 
 </p>
 
 ---
 
-# 💻 Tech Stack
+## 🚀 Featured Projects
 
-<p align="center">
+### 🏦 Bank Management System
 
-<img src="https://skillicons.dev/icons?i=java,c,html,css,js,mysql,git,github,vscode,idea,spring,postman"/>
+✔ Login Authentication
 
-</p>
-
----
-
-# 🚀 Featured Projects
-
-## 🏦 Bank Management System
-
-✔ Secure Login Authentication
-
-✔ Create New Bank Account
+✔ Create Account
 
 ✔ Deposit Money
 
@@ -87,7 +67,7 @@ Become a Professional Software Engineer, build scalable software, and contribute
 
 ✔ Balance Inquiry
 
-✔ Binary Search Tree (BST)
+✔ Binary Search Tree
 
 ✔ File Handling
 
@@ -95,50 +75,39 @@ Become a Professional Software Engineer, build scalable software, and contribute
 
 ---
 
-## ✈ Airline Resource Allocation System
+### ✈ Airline Resource Allocation System
 
 ✔ Java OOP
 
-✔ Flight & Resource Management
+✔ Resource Management
 
-✔ Object-Oriented Design
+✔ Flight Allocation
 
 ---
 
-## 🚌 Bus & Hotel Reservation System
+### 🚌 Bus & Hotel Reservation System
 
 ✔ C Programming
 
-✔ Reservation Management
+✔ Reservation System
 
-✔ Booking System
+✔ Booking Management
 
 ---
 
-## 🚗 Car Showcase Website
+### 🌐 Car Showcase Website
 
-✔ HTML5
+✔ HTML
 
-✔ CSS3
+✔ CSS
 
 ✔ JavaScript
 
-✔ Responsive UI
+✔ Responsive Design
 
 ---
 
-# 📚 Currently Learning
-
-- 🌐 Full Stack Development
-- 🍃 Spring Boot
-- 🗄️ MySQL
-- 📦 Git & GitHub
-- ⚡ REST APIs
-- 📊 Advanced DSA
-
----
-
-# 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
 
@@ -150,7 +119,7 @@ Become a Professional Software Engineer, build scalable software, and contribute
 
 ---
 
-# 🔥 GitHub Streak
+## 🔥 GitHub Streak
 
 <p align="center">
 
@@ -160,7 +129,7 @@ Become a Professional Software Engineer, build scalable software, and contribute
 
 ---
 
-# 🏆 GitHub Achievements
+## 🏆 GitHub Trophies
 
 <p align="center">
 
@@ -170,7 +139,7 @@ Become a Professional Software Engineer, build scalable software, and contribute
 
 ---
 
-# 📈 Contribution Graph
+## 📈 Contribution Graph
 
 <p align="center">
 
@@ -180,50 +149,16 @@ Become a Professional Software Engineer, build scalable software, and contribute
 
 ---
 
-# 🎯 Current Focus
+## 👀 Profile Views
 
-🚀 Building Real-World Software Projects
+<p align="center">
 
-📚 Improving Problem Solving Skills
+<img src="https://komarev.com/ghpvc/?username=saadahmed123gs&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
 
-💻 Mastering Java & Spring Boot
-
-🌐 Becoming a Full Stack Developer
-
-🤝 Looking for Internship Opportunities
+</p>
 
 ---
 
-# 💡 Developer Quote
-
-> **"First, solve the problem. Then, write the code."**  
-> — John Johnson
-
----
-
-# ☕ Fun Facts
-
-- 💙 I enjoy building desktop applications.
-- 🌐 I love creating modern web applications.
-- 📚 I learn something new every day.
-- 🚀 I believe consistency beats talent.
-
----
-
-# 📫 Contact
-
-📧 **Email:** saadahmed1415@gmail.com
-
-💼 **LinkedIn:** YOUR_LINKEDIN_URL
-
-🐙 **GitHub:** https://github.com/saadahmed123gs
-
----
-
-<div align="center">
-
-## ⭐ Thanks for Visiting My Profile ⭐
-
-### 🚀 Keep Learning • Keep Building • Keep Growing 🚀
-
-</div>
+<h3 align="center">
+⭐ Thanks for Visiting My Profile ⭐
+</h3>
